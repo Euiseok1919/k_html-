@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>청냠리 | 홈</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-gray-100">
+
+<div class="max-w-md mx-auto min-h-screen bg-white shadow-lg flex flex-col">
+    <main id="homeScreen" class="screen p-6 flex-grow">
+        <header class="flex justify-between items-center mb-6">
+            <h1 class="text-3xl font-bold text-gray-800">청냠리</h1>
+            <div class="flex items-center space-x-4">
+                <button class="relative" onclick="showNotificationModal()">
+                    <i class="ph ph-bell text-2xl text-gray-600"></i>
+                </button>
+                <button class="relative" onclick="showCartModal()">
+                    <i class="ph ph-shopping-cart text-2xl text-gray-600"></i>
+                    <span id="cart-count-indicator">0</span>
+                </button>
+            </div>
+        </header>
+
+        <a href="./search.html" class="relative block mb-6">
+            <input type="text" placeholder="오늘은 뭘 드실라우?" class="w-full p-4 pl-12 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 pointer-events-none" readonly/>
+            <i class="ph ph-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-xl"></i>
+        </a>
+
+        <div class="bg-blue-50 p-5 rounded-xl mb-8 text-center">
+            <h2 class="font-bold text-lg text-blue-800">오늘은 내가 요리사! 🍳</h2>
+            <p class="text-sm text-blue-700 mt-1 mb-4">레시피만 등록하면 장보기가 쉬워져유</p>
+            <a href="./smartShopping.html" class="bg-blue-500 text-white px-5 py-2 rounded-lg text-sm font-semibold hover:bg-blue-600 transition">스마트 장보기</a>
+        </div>
+
+        <section>
+            <h3 class="font-bold text-xl mb-4 text-gray-800">카테고리</h3>
+            <div id="category-shortcuts" class="grid grid-cols-4 gap-4 text-center">
+                </div>
+        </section>
+        
+        <div class="mt-8 bg-yellow-50 p-5 rounded-xl flex items-center justify-between">
+            <div>
+                <h3 class="font-bold text-gray-800">어디 시장으로 가시나유?</h3>
+                <p class="text-sm text-gray-600">시장 지도를 보고 한눈에!</p>
+            </div>
+            <a href="./map.html" class="bg-yellow-400 text-yellow-900 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-yellow-500 transition">지도보기</a>
+        </div>
+    </main>
+
+    <nav class="sticky bottom-0 bg-white border-t flex justify-around py-2">
+        <a href="./search.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-magnifying-glass text-2xl"></i><span class="text-xs mt-1">검색</span>
+        </a>
+        <a href="./favorites.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-heart text-2xl"></i><span class="text-xs mt-1">관심가게</span>
+        </a>
+        <a href="./home.html" class="flex flex-col items-center text-blue-600 font-bold w-1/4">
+            <i class="ph-fill ph-house text-2xl"></i><span class="text-xs mt-1">홈</span>
+        </a>
+        <a href="./recentStores.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-eye text-2xl"></i><span class="text-xs mt-1">최근본가게</span>
+        </a>
+        <a href="./myOrders.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-user text-2xl"></i><span class="text-xs mt-1">내주문</span>
+        </a>
+    </nav>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>

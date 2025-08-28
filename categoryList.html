@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>청냠리 | 카테고리</title>
+    <script src="https://cdn.tailwindcss.com"></script><script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-gray-100">
+
+<div class="max-w-md mx-auto min-h-screen bg-white shadow-lg flex flex-col">
+    <main id="categoryListScreen" class="screen flex-grow">
+        <header class="sticky top-0 bg-white z-10 flex items-center p-4 border-b">
+            <button onclick="history.back()" class="p-2 -ml-2"><i class="ph ph-arrow-left text-2xl"></i></button>
+            <h1 id="category-list-title" class="text-xl font-bold flex-grow text-center">카테고리</h1>
+            <div class="w-8"></div>
+        </header>
+        <div id="category-store-list" class="space-y-1 px-2 py-4">
+            </div>
+    </main>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>
