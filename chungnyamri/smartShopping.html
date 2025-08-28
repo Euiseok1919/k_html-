@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>청냠리 | 스마트 장보기</title>
+    <script src="https://cdn.tailwindcss.com"></script><script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-gray-100">
+
+<div class="max-w-md mx-auto min-h-screen bg-white shadow-lg flex flex-col">
+    <main id="smartShoppingScreen" class="screen flex-grow">
+        <header class="sticky top-0 bg-white z-10 flex items-center p-4 border-b">
+            <button onclick="history.back()" class="p-2 -ml-2"><i class="ph ph-arrow-left text-2xl"></i></button>
+            <h1 class="text-xl font-bold flex-grow text-center">스마트 장보기</h1>
+            <button class="p-2" onclick="showRecipeModal()"><i class="ph ph-plus text-2xl"></i></button>
+        </header>
+        <div id="recipe-list" class="p-4 space-y-3">
+             </div>
+    </main>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>
