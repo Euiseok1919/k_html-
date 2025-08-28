@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>청냠리 | 최근 본 가게</title>
+    <script src="https://cdn.tailwindcss.com"></script><script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-gray-100">
+
+<div class="max-w-md mx-auto min-h-screen bg-white shadow-lg flex flex-col">
+    <main id="recentStoresScreen" class="screen flex-grow">
+        <header class="sticky top-0 bg-white z-10 flex items-center p-4 border-b">
+            <button onclick="history.back()" class="p-2 -ml-2"><i class="ph ph-arrow-left text-2xl"></i></button>
+            <h1 class="text-xl font-bold flex-grow text-center">최근 본 가게</h1>
+            <div class="w-8"></div>
+        </header>
+        
+        <div id="recent-store-list" class="space-y-1 px-2 py-4">
+            </div>
+    </main>
+
+    <nav class="sticky bottom-0 bg-white border-t flex justify-around py-2">
+        <a href="./search.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-magnifying-glass text-2xl"></i><span class="text-xs mt-1">검색</span>
+        </a>
+        <a href="./favorites.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-heart text-2xl"></i><span class="text-xs mt-1">관심가게</span>
+        </a>
+        <a href="./home.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-house text-2xl"></i><span class="text-xs mt-1">홈</span>
+        </a>
+        <a href="./recentStores.html" class="flex flex-col items-center text-blue-600 font-bold w-1/4">
+            <i class="ph-fill ph-eye text-2xl"></i><span class="text-xs mt-1">최근본가게</span>
+        </a>
+        <a href="./myOrders.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-user text-2xl"></i><span class="text-xs mt-1">내주문</span>
+        </a>
+    </nav>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>

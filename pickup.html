@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>청냠리 | QR 픽업</title>
+    <script src="https://cdn.tailwindcss.com"></script><script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-gray-100">
+
+<div class="max-w-md mx-auto min-h-screen bg-white shadow-lg flex flex-col">
+    <main id="pickupScreen" class="screen p-4 flex flex-col items-center justify-center text-center flex-grow">
+        <header class="w-full flex items-center p-4 border-b absolute top-0 bg-white">
+            <button onclick="history.back()" class="p-2 -ml-2"><i class="ph ph-arrow-left text-2xl"></i></button>
+            <h1 class="text-xl font-bold flex-grow text-center">픽업 주문 확인</h1>
+            <div class="w-8"></div>
+        </header>
+        <h2 class="text-2xl font-bold mb-2">주문 확인</h2>
+        <p class="text-gray-600 mb-6">가게 사장님께 QR코드를 보여주세요.</p>
+        <div id="qrcode" class="p-4 bg-white rounded-lg shadow-lg"></div>
+        <p class="mt-4 font-semibold text-lg">주문번호: <span id="order-number-display">12345</span></p>
+    </main>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>청냠리 | 시장 지도</title>
+    <script src="https://cdn.tailwindcss.com"></script><script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-gray-100">
+
+<div class="max-w-md mx-auto min-h-screen bg-white shadow-lg flex flex-col">
+    <main id="mapScreen" class="screen flex-grow flex flex-col">
+        <header class="flex items-center p-4 border-b">
+            <button onclick="history.back()" class="p-2 -ml-2"><i class="ph ph-arrow-left text-2xl"></i></button>
+            <h1 class="text-xl font-bold flex-grow text-center">시장 지도</h1>
+            <div class="w-8"></div>
+        </header>
+        <div class="relative flex-grow">
+            <div id="mapLoading" class="absolute inset-0 flex items-center justify-center bg-white z-10">
+                <p>지도 불러오는 중...</p>
+            </div>
+            <iframe id="marketMapFrame" class="w-full h-full border-0" style="display: none;"></iframe>
+        </div>
+    </main>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>

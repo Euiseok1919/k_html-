@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>청냠리 | 검색</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-gray-100">
+
+<div class="max-w-md mx-auto min-h-screen bg-white shadow-lg flex flex-col">
+    <main id="searchScreen" class="screen flex-grow">
+        <header class="sticky top-0 bg-white z-10 flex items-center p-4 border-b">
+            <div class="relative flex-grow">
+                <input type="text" id="searchInput" onkeyup="handleSearch()" placeholder="가게나 상품을 검색해보세요" class="w-full bg-gray-100 p-3 pl-10 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"/>
+                <i class="ph ph-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"></i>
+            </div>
+        </header>
+
+        <div class="px-4">
+            <div id="category-filter-buttons" class="flex space-x-2 my-4 overflow-x-auto whitespace-nowrap pb-2">
+                <button onclick="filterByCategory('전체', this)" class="category-btn px-4 py-2 border rounded-full text-sm filter-active">전체</button>
+                <button onclick="filterByCategory('청과물', this)" class="category-btn px-4 py-2 border rounded-full text-sm">청과물</button>
+                <button onclick="filterByCategory('정육점', this)" class="category-btn px-4 py-2 border rounded-full text-sm">정육점</button>
+                <button onclick="filterByCategory('수산물', this)" class="category-btn px-4 py-2 border rounded-full text-sm">수산물</button>
+                <button onclick="filterByCategory('반찬/김치', this)" class="category-btn px-4 py-2 border rounded-full text-sm">반찬/김치</button>
+                <button onclick="filterByCategory('농산물', this)" class="category-btn px-4 py-2 border rounded-full text-sm">농산물</button>
+            </div>
+        </div>
+
+        <div id="store-list-container" class="space-y-1 px-2 pb-4">
+            <p class="text-gray-500 text-center py-10">가게 목록을 불러오는 중...</p>
+        </div>
+    </main>
+
+    <nav class="sticky bottom-0 bg-white border-t flex justify-around py-2">
+        <a href="./search.html" class="flex flex-col items-center text-blue-600 font-bold w-1/4">
+            <i class="ph-fill ph-magnifying-glass text-2xl"></i><span class="text-xs mt-1">검색</span>
+        </a>
+        <a href="./favorites.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-heart text-2xl"></i><span class="text-xs mt-1">관심가게</span>
+        </a>
+        <a href="./home.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-house text-2xl"></i><span class="text-xs mt-1">홈</span>
+        </a>
+        <a href="./recentStores.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-eye text-2xl"></i><span class="text-xs mt-1">최근본가게</span>
+        </a>
+        <a href="./myOrders.html" class="flex flex-col items-center text-gray-500 w-1/4 hover:text-blue-600 transition">
+            <i class="ph ph-user text-2xl"></i><span class="text-xs mt-1">내주문</span>
+        </a>
+    </nav>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>
